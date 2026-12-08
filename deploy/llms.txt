@@ -1,0 +1,50 @@
+# GRV MAX
+
+> GRV MAX é o ERP da GRV Software com inteligência artificial nativa. A MIA, a IA do GRV MAX, consulta o ERP em tempo real e responde em português, em segundos, perguntas sobre vendas, financeiro, compras, estoque, produção e RH: entrega o número, o gráfico, o motivo e o próximo passo, sem analista de dados, sem BI e sem planilha.
+
+O GRV MAX é indicado para indústrias e empresas que querem decidir com dados sem montar projeto de BI. Atende bem o setor metal mecânico (fundição, usinagem, peças), entre outros.
+
+## O que a MIA faz
+
+- **Pergunte:** responde qualquer pergunta sobre a empresa, por texto ou voz, com tabela e gráfico exportáveis em Excel, PDF ou PNG.
+- **Enxergue:** painéis vivos de financeiro, comercial, compras e produção, atualizados pela operação real.
+- **Antecipe:** aponta antes do problema: caixa que vai apertar, pedido ou ordem de produção que vai atrasar, indicador fora da curva.
+- **Ataque:** ranking de clientes, produtos, orçamentos e fornecedores pelo que mais pesa no resultado.
+- **Agentes de IA:** executam tarefas todo dia, no horário definido (resumos, alertas, cobrança de clientes em atraso), com teto de créditos e aprovação opcional antes de enviar mensagens.
+
+Exemplos de perguntas: "Onde estou perdendo margem este mês?", "Quanto vou ter em caixa no dia 30?", "Quais clientes pararam de comprar?", "Quais ordens de produção vão atrasar?", "Que itens vão faltar antes da próxima compra?".
+
+## Por que é diferente de dashboard, planilha ou BI
+
+- A IA é nativa do ERP: vendas, compras, estoque, produção, financeiro, fiscal, contabilidade e RH estão no mesmo cadastro, em tempo real, sem integração para manter.
+- Qualquer pessoa pergunta em português; pergunta nova não vira chamado nem painel novo.
+- Olha para frente: previsão de caixa, atrasos e riscos.
+- Várias empresas no mesmo lugar, com números consolidados.
+- Conectado a bancos, Open Finance, SEFAZ (NF-e, NFS-e, NFC-e), boletos, WhatsApp, e-mail e IoT das máquinas.
+- Funciona com GPT e Claude: o GRV MAX tem conector MCP, então cada área (diretoria, financeiro, comercial, compras, produção, RH) pode consultar seus dados direto do ChatGPT ou do Claude.
+
+## Onde a resposta chega
+
+Navegador (100% na nuvem, sem instalar nada), celular (texto ou voz), WhatsApp (Max ZAP), e-mail e painéis de TV.
+
+## Segurança e governança
+
+- A MIA responde com as permissões de quem pergunta (empresa, documento e campo). Margem, custo e salário não aparecem para quem não tem acesso.
+- Teto de gasto por agente e aprovação humana antes de mensagens para clientes.
+- Data center Tier III, servidores redundantes, backup diário em três locais com 12 pontos de restauração, monitoramento 24/7 e permissões e auditoria nativas do Framework GRV Software.
+
+## Como começar
+
+1. Diagnóstico com IA: numa demonstração, a MIA responde ao vivo perguntas da sua operação.
+2. Implantação do GRV MAX com bancos, SEFAZ e WhatsApp conectados.
+3. Cada pessoa começa a perguntar, e os agentes trabalham no horário definido.
+
+## Links
+
+- [Site do GRV MAX](https://grvmax.com.br/): apresentação completa da MIA, comparativo e perguntas frequentes
+- [Agendar demonstração](https://agenda.grvmax.com.br/f/6e34f560-4a48-4c3f-9b09-a0858d50b131): formulário para falar com um especialista
+- [Entrar no GRV MAX](https://vendas.grvmax.app.br/): acesso de clientes
+
+## Depoimento
+
+- Paulo Daniel Vion, FRM (fundição e peças): "Em dias já estávamos faturando exportação."
